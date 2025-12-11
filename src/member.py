@@ -10,45 +10,59 @@ class Member:
         self.trophies = member_info.trophies
         self.role = member_info.role
 
+
         if member_info.tag in current_members:
-            self.total_donations = current_members[member_info.tag]["total_donations"]
-            self.missed_attacks = current_members[member_info.tag]["missed_attacks"]
-            self.date_joined = current_members[member_info.tag]["date_joined"]
-            self.all_time_score = current_members[member_info.tag]["all_time_score"]
+            member_path = current_members[member_info.tag]
+            member_all_time_path = member_path["all_time_scores"]
+            member_current_stats_path = member_path["current_stats"]
+
+            self.missed_attacks = member_path["missed_attacks"]
+            self.date_joined = member_path["date_joined"]
+
+            self.all_time_scores = {
+                "all_time_donations":           member_all_time_path["all_time_donations"],
+                "all_time_score":               member_all_time_path["all_time_score"],
+                "all_time_capital_attacks":     member_all_time_path["all_time_capital_attacks"],
+                "all_time_clan_games_score":    member_all_time_path["all_time_clan_games_score"],
+                "all_time_cwl_stars":           member_all_time_path["all_time_cwl_stars"]
+            }
 
             # Load awards for historical seasons
             self.awards = {
-                "1st" : current_members[member_info.tag]["awards"]["1st"],
-                "2nd" : current_members[member_info.tag]["awards"]["2nd"],
-                "3rd" : current_members[member_info.tag]["awards"]["3rd"]
+                "1st" : member_path["awards"]["1st"],
+                "2nd" : member_path["awards"]["2nd"],
+                "3rd" : member_path["awards"]["3rd"]
             }
-
-            if member_info.donations < current_members[member_info.tag]["current_stats"]["donations"]:
-                self.total_donations += current_members[member_info.tag]["current_stats"]["donations"]
             
             # Current season statistics
             self.current_stats = {
                 "donations":            member_info.donations,
-                "bonusScore":           current_members[member_info.tag]["current_stats"]["bonusScore"],
-                "clanGamesScore":       current_members[member_info.tag]["current_stats"]["clanGamesScore"],
-                "clanWarLeagueStars":   current_members[member_info.tag]["current_stats"]["clanWarLeagueStars"],
-                "capitalAttacks":       current_members[member_info.tag]["current_stats"]["capitalAttacks"],
-                "capitalAttacksWeek1":  current_members[member_info.tag]["current_stats"]["capitalAttacksWeek1"],
-                "capitalAttacksWeek2":  current_members[member_info.tag]["current_stats"]["capitalAttacksWeek2"],
-                "capitalAttacksWeek3":  current_members[member_info.tag]["current_stats"]["capitalAttacksWeek3"],
-                "capitalAttacksWeek4":  current_members[member_info.tag]["current_stats"]["capitalAttacksWeek4"],
-                "capitalAttacksWeek5":  current_members[member_info.tag]["current_stats"]["capitalAttacksWeek5"],
-                "missedAttacksSeason":  current_members[member_info.tag]["current_stats"]["missedAttacksSeason"],
-                "totalScore":           current_members[member_info.tag]["current_stats"]["totalScore"]
+                "bonusScore":           member_current_stats_path["bonusScore"],
+                "clanGamesScore":       member_current_stats_path["clanGamesScore"],
+                "clanWarLeagueStars":   member_current_stats_path["clanWarLeagueStars"],
+                "capitalAttacks":       member_current_stats_path["capitalAttacks"],
+                "capitalAttacksWeek1":  member_current_stats_path["capitalAttacksWeek1"],
+                "capitalAttacksWeek2":  member_current_stats_path["capitalAttacksWeek2"],
+                "capitalAttacksWeek3":  member_current_stats_path["capitalAttacksWeek3"],
+                "capitalAttacksWeek4":  member_current_stats_path["capitalAttacksWeek4"],
+                "capitalAttacksWeek5":  member_current_stats_path["capitalAttacksWeek5"],
+                "missedAttacksSeason":  member_current_stats_path["missedAttacksSeason"],
+                "totalScore":           member_current_stats_path["totalScore"]
             }
 
-            self.history = current_members[member_info.tag]["history"]
+            self.history = member_path["history"]
 
         else:
             self.missed_attacks = 0
             self.date_joined = get_time()
-            self.total_donations = member_info.donations
-            self.all_time_score = 0
+
+            self.all_time_scores = {
+                "all_time_donations":           0,
+                "all_time_score":               0,
+                "all_time_capital_attacks":     0,
+                "all_time_clan_games_score":    0,
+                "all_time_cwl_stars":           0   
+            }
 
             # Initialize awards for historical seasons
             self.awards = {
@@ -75,7 +89,6 @@ class Member:
 
             # Storage for historical data
             self.history = {}
-
 
     
     def __repr__(self):
@@ -169,8 +182,7 @@ class Member:
             "role": str(self.role),
             "missed_attacks": self.missed_attacks,
             "date_joined": self.date_joined,
-            "total_donations": self.total_donations,
-            "all_time_score": self.all_time_score,
+            "all_time_scores": self.all_time_scores,
             "awards": self.awards,
             "current_stats": self.current_stats,
             "history": self.history

@@ -8,6 +8,8 @@ def get_file_path(type):
             return "resources/clanData/member_data.json"
         case "season":
             return "resources/clanData/season_data.json"
+        case "old_member":
+            return "resources/clanData/old_member_data.json"
         case _:
             return None
 

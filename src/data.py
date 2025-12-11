@@ -5,7 +5,11 @@ from utils import get_time
 from member import Member
 
 
-
+def load_old_member_data():
+    member_data = read_from_file("old_member")
+    if "error" in member_data:
+        return {}
+    return member_data
 
 def get_old_members():
     member_data = read_from_file("member")
@@ -15,12 +19,11 @@ def get_old_members():
 
 
 def create_member_data(members):
-    old_members = get_old_members()
+    current_members = read_from_file("member")
 
     member_list = []
     for member in members:
-
-        member_obj = Member(member, old_members)
+        member_obj = Member(member, current_members)
         member_list.append(member_obj)
     
     return member_list
