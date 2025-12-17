@@ -11,7 +11,7 @@ def load_old_member_data():
         return {}
     return member_data
 
-def get_old_members():
+def get_current_members():
     member_data = read_from_file("member")
     if "error" in member_data:
         return {}
@@ -19,7 +19,21 @@ def get_old_members():
 
 
 def create_member_data(members):
-    current_members = read_from_file("member")
+    current_members = get_current_members()
+
+    # Check for members that are in current_members but not in the new members list
+    new_member_tags = {member.tag for member in members}
+    missing_members = {}
+
+    for current_member in current_members:
+        if current_member not in new_member_tags:
+            print("hitta")
+            missing_members[current_member] = current_members[current_member]
+
+    if missing_members:
+        old_member_data = load_old_member_data()
+        old_member_data.update(missing_members)
+        write_to_file("old_member", old_member_data)
 
     member_list = []
     for member in members:

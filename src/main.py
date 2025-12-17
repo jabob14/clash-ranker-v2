@@ -9,14 +9,15 @@ from filehandler import write_to_file
 def main_menu(COC_EMAIL, COC_PASSWORD, CLAN_TAG):
 
     print("Main running...")
+
+
+
     
     member_data = asyncio.run(fetch_clan_data(COC_EMAIL, COC_PASSWORD, CLAN_TAG))
 
     member_data = sort_members_by_score(member_data)
 
     member_list = {}
-
-    archive_season_data(member_data, "Season 1")
 
     for member in member_data:
         member_list[member.tag] = member.to_json()
