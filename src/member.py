@@ -112,7 +112,8 @@ class Member:
                 "totalScore": 0
             }
 
-       
+    
+    # Calculate total score
     def calulate_score(self):
         total_score = 0
 
@@ -168,10 +169,7 @@ class Member:
             self.awards["3rd"] += 1
 
 
-    def to_dict(self):
-        return
-
-
+    # Convert member data to dictionary to save as JSON
     def to_json(self):
         return {
             "name": self.name,

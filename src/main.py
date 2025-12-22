@@ -13,7 +13,7 @@ def main_menu(COC_EMAIL, COC_PASSWORD, CLAN_TAG):
 
 
     
-    member_data = asyncio.run(fetch_clan_data(COC_EMAIL, COC_PASSWORD, CLAN_TAG))
+    clan_data, member_data = asyncio.run(fetch_clan_data(COC_EMAIL, COC_PASSWORD, CLAN_TAG))
 
     member_data = sort_members_by_score(member_data)
 
@@ -23,6 +23,7 @@ def main_menu(COC_EMAIL, COC_PASSWORD, CLAN_TAG):
         member_list[member.tag] = member.to_json()
 
     write_to_file("member", member_list)
+    write_to_file("clan", clan_data)
 
 
 def archive_season_data(members, season_label):

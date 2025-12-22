@@ -4,10 +4,10 @@
         "tag": "#8Q2RVGQV2",
         "townhall": 18,
         "level": 235,
-        "trophies": 380,
+        "trophies": 893,
         "role": "Co-Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -21,7 +21,7 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 3372,
+            "donations": 3846,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -40,11 +40,11 @@
         "name": "LamaCraft",
         "tag": "#229P2LP2",
         "townhall": 18,
-        "level": 210,
+        "level": 211,
         "trophies": 0,
         "role": "Co-Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -58,7 +58,7 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 701,
+            "donations": 850,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -78,10 +78,10 @@
         "tag": "#RV9UUYJG",
         "townhall": 18,
         "level": 222,
-        "trophies": 143,
+        "trophies": 632,
         "role": "Co-Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -95,7 +95,7 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 1815,
+            "donations": 2281,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -115,10 +115,10 @@
         "tag": "#29J0CP0G0",
         "townhall": 18,
         "level": 210,
-        "trophies": 72,
+        "trophies": 320,
         "role": "Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -132,7 +132,7 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 1248,
+            "donations": 1331,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -152,10 +152,10 @@
         "tag": "#R8PG2VL2",
         "townhall": 18,
         "level": 211,
-        "trophies": 104,
+        "trophies": 260,
         "role": "Co-Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -164,12 +164,12 @@
             "all_time_cwl_stars": 0
         },
         "awards": {
-            "1st": 0,
+            "1st": 3,
             "2nd": 0,
             "3rd": 0
         },
         "current_stats": {
-            "donations": 1127,
+            "donations": 1210,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -188,11 +188,11 @@
         "name": "Jabzein",
         "tag": "#29J2Y9R00",
         "townhall": 17,
-        "level": 183,
-        "trophies": 398,
+        "level": 184,
+        "trophies": 829,
         "role": "Co-Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -202,48 +202,11 @@
         },
         "awards": {
             "1st": 0,
-            "2nd": 0,
-            "3rd": 0
+            "2nd": 7,
+            "3rd": 1
         },
         "current_stats": {
-            "donations": 3000,
-            "bonusScore": 0,
-            "clanGamesScore": 0,
-            "clanWarLeagueStars": 0,
-            "capitalAttacks": 0,
-            "capitalAttacksWeek1": 0,
-            "capitalAttacksWeek2": 0,
-            "capitalAttacksWeek3": 0,
-            "capitalAttacksWeek4": 0,
-            "capitalAttacksWeek5": 0,
-            "missedAttacksSeason": 0,
-            "totalScore": 0
-        },
-        "history": {}
-    },
-    "#9CJJGU2V8": {
-        "name": "andreas",
-        "tag": "#9CJJGU2V8",
-        "townhall": 17,
-        "level": 206,
-        "trophies": 153,
-        "role": "Elder",
-        "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
-        "all_time_scores": {
-            "all_time_donations": 0,
-            "all_time_score": 0,
-            "all_time_capital_attacks": 0,
-            "all_time_clan_games_score": 0,
-            "all_time_cwl_stars": 0
-        },
-        "awards": {
-            "1st": 0,
-            "2nd": 0,
-            "3rd": 0
-        },
-        "current_stats": {
-            "donations": 803,
+            "donations": 3164,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -263,10 +226,10 @@
         "tag": "#202LJGYLL",
         "townhall": 17,
         "level": 219,
-        "trophies": 0,
+        "trophies": 695,
         "role": "Co-Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -280,7 +243,44 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 1371,
+            "donations": 1694,
+            "bonusScore": 0,
+            "clanGamesScore": 0,
+            "clanWarLeagueStars": 0,
+            "capitalAttacks": 0,
+            "capitalAttacksWeek1": 0,
+            "capitalAttacksWeek2": 0,
+            "capitalAttacksWeek3": 0,
+            "capitalAttacksWeek4": 0,
+            "capitalAttacksWeek5": 0,
+            "missedAttacksSeason": 0,
+            "totalScore": 0
+        },
+        "history": {}
+    },
+    "#9CJJGU2V8": {
+        "name": "andreas",
+        "tag": "#9CJJGU2V8",
+        "townhall": 17,
+        "level": 206,
+        "trophies": 510,
+        "role": "Elder",
+        "missed_attacks": 0,
+        "date_joined": "2025-12-21T21:39:03Z",
+        "all_time_scores": {
+            "all_time_donations": 0,
+            "all_time_score": 0,
+            "all_time_capital_attacks": 0,
+            "all_time_clan_games_score": 0,
+            "all_time_cwl_stars": 0
+        },
+        "awards": {
+            "1st": 0,
+            "2nd": 0,
+            "3rd": 0
+        },
+        "current_stats": {
+            "donations": 976,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -303,7 +303,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -314,10 +314,10 @@
         "awards": {
             "1st": 0,
             "2nd": 0,
-            "3rd": 0
+            "3rd": 2
         },
         "current_stats": {
-            "donations": 1023,
+            "donations": 1076,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -337,10 +337,10 @@
         "tag": "#JU02QQCG",
         "townhall": 15,
         "level": 162,
-        "trophies": 59,
+        "trophies": 144,
         "role": "Elder",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -354,7 +354,7 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 1082,
+            "donations": 1246,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -377,7 +377,7 @@
         "trophies": 0,
         "role": "Co-Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -411,10 +411,10 @@
         "tag": "#2Q298C0U8",
         "townhall": 15,
         "level": 155,
-        "trophies": 383,
+        "trophies": 452,
         "role": "Co-Leader",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -451,7 +451,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -485,10 +485,10 @@
         "tag": "#2PGRRPPUL",
         "townhall": 14,
         "level": 131,
-        "trophies": 67,
+        "trophies": 165,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -502,7 +502,7 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 190,
+            "donations": 208,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -521,11 +521,11 @@
         "name": "Lirarn",
         "tag": "#LLC0YL890",
         "townhall": 13,
-        "level": 136,
-        "trophies": 0,
+        "level": 138,
+        "trophies": 309,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -539,7 +539,7 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 36,
+            "donations": 50,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -558,11 +558,11 @@
         "name": "Easy win7479",
         "tag": "#G0PU8VG22",
         "townhall": 13,
-        "level": 132,
-        "trophies": 294,
+        "level": 134,
+        "trophies": 322,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -576,7 +576,7 @@
             "3rd": 0
         },
         "current_stats": {
-            "donations": 15,
+            "donations": 18,
             "bonusScore": 0,
             "clanGamesScore": 0,
             "clanWarLeagueStars": 0,
@@ -599,7 +599,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -636,7 +636,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -673,7 +673,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -710,7 +710,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -743,11 +743,11 @@
         "name": "Nissepojken",
         "tag": "#GYVLG9GP0",
         "townhall": 10,
-        "level": 50,
+        "level": 52,
         "trophies": 249,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -784,7 +784,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -821,7 +821,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -858,7 +858,7 @@
         "trophies": 1059,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -895,7 +895,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -932,7 +932,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -969,7 +969,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -1002,11 +1002,11 @@
         "name": "Kfftwminidust",
         "tag": "#8802VG9R0",
         "townhall": 9,
-        "level": 65,
+        "level": 66,
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -1043,7 +1043,7 @@
         "trophies": 0,
         "role": "Elder",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,
@@ -1080,7 +1080,7 @@
         "trophies": 0,
         "role": "Member",
         "missed_attacks": 0,
-        "date_joined": "2025-12-17T15:24:40Z",
+        "date_joined": "2025-12-21T21:39:03Z",
         "all_time_scores": {
             "all_time_donations": 0,
             "all_time_score": 0,

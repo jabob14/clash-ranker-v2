@@ -1,14 +1,56 @@
 {
-    "lastUpdated": "",
-    
+    "lastUpdated": "2025-12-22T00:25:42Z",
     "clanInfo": {
-        "clanName": "",
-        "clanTag": "",
-        "clanBadge": "",
-        "clanLevel": 0,
-        "clanDescription": "",
-        "clanMembers": 0,
-        "warLeague": "",
-        "capitalLeague": ""
+        "clanTag": "#200YVCV22",
+        "clanName": "COC BOYS",
+        "clanBadge": "https://api-assets.clashofclans.com/badges/200/1sP2IHSbYCuidd4oM40d5B5m1PAogkT2YXUgzUXuHZc.png",
+        "clanLevel": 14,
+        "clanType": "inviteOnly",
+        "clanDescription": "V\u00e4lkommen till COC BOYS! \ud83e\udd8d   (cocboys.se)                                    \u2022Attackera alltid i CWL och CW om du \u00e4r med.                                 \u2022Alltid 50,000 points i clan games.                            \u2022Maxad clan capital.",
+        "clanLocation": "Sweden",
+        "clanPoints": 45150,
+        "clanBuilderBasePoints": 25511,
+        "clanCapitalPoints": 2777,
+        "clanRequiedTownhall": 16,
+        "clanWarFrequency": "always",
+        "clanWarStreak": 2,
+        "clanWarWins": 139,
+        "clanWarTies": 5,
+        "clanWarLosses": 103,
+        "clanWarTotal": 247,
+        "clanMemberCount": 30,
+        "clanWarLeague": "Master League III",
+        "clanCapitalLeague": "Master League III",
+        "clanSharelink": "https://link.clashofclans.com/en?action=OpenClanProfile&tag=%23200YVCV22"
+    },
+    "topMembers": {
+        "top1": {
+            "name": "Jabzein",
+            "awards": {
+                "1st": 0,
+                "2nd": 7,
+                "3rd": 1
+            }
+        },
+        "top2": {
+            "name": "Vktor",
+            "awards": {
+                "1st": 3,
+                "2nd": 0,
+                "3rd": 0
+            }
+        },
+        "top3": {
+            "name": "Teddo",
+            "awards": {
+                "1st": 0,
+                "2nd": 0,
+                "3rd": 2
+            }
+        }
+    },
+    "countDown": {
+        "cwl": "2026-01-01T00:00:00+00:00Z",
+        "clanGames": "2025-12-22T00:00:00+00:00Z"
     }
 }

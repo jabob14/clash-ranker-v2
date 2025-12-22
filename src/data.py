@@ -1,7 +1,8 @@
 import coc
 
+from config import *
 from filehandler import read_from_file, write_to_file
-from utils import get_time
+from utils import get_time, get_cwl_date, get_clan_games_date
 from member import Member
 
 
@@ -18,6 +19,8 @@ def get_current_members():
     return member_data
 
 
+
+# Format member data correctly
 def create_member_data(members):
     current_members = get_current_members()
 
@@ -43,29 +46,73 @@ def create_member_data(members):
     return member_list
 
 
-# Sort members by total score
-def sort_members_by_score(members):
-    return sorted(members, key=lambda m: m.current_stats["totalScore"], reverse=True)
-
- 
 # Format clan data into dictionary
 def create_clan_data(clan):
+
     time = get_time()
 
     clan_data = {
         "lastUpdated": time,
         "clanInfo": {
-            "clanName": clan.name,
             "clanTag": clan.tag,
+            "clanName": clan.name,
             "clanBadge": clan.badge.url,
             "clanLevel": clan.level,
+            "clanType": clan.type,
             "clanDescription": clan.description,
-            "clanMembers": clan.member_count,
-            "warLeague": clan.war_league.name if clan.war_league else "",
-            "capitalLeague": clan.capital_league.name if clan.capital_league else ""
+            "clanLocation": clan.location.name if clan.location else "Unknown",
+            "clanPoints": clan.points,
+            "clanBuilderBasePoints": clan.builder_base_points,
+            "clanCapitalPoints": clan.capital_points,
+            "clanRequiedTownhall": clan.required_townhall,
+            "clanWarFrequency": clan.war_frequency,
+            "clanWarStreak": clan.war_win_streak,
+            "clanWarWins": clan.war_wins,
+            "clanWarTies": clan.war_ties,
+            "clanWarLosses": clan.war_losses,
+            "clanWarTotal": clan.war_wins + clan.war_ties + clan.war_losses,
+            "clanMemberCount": clan.member_count,
+            "clanWarLeague": clan.war_league.name if clan.war_league else "",
+            "clanCapitalLeague": clan.capital_league.name if clan.capital_league else "",
+            "clanSharelink": clan.share_link
+        },
+        "topMembers": {
+        },
+        "countDown": {
+            "cwl": get_cwl_date(),
+            "clanGames": get_clan_games_date()
         }
     }
+
     return clan_data
+
+
+# Sort members by total score
+def sort_members_by_score(members):
+    return sorted(members, key=lambda m: m.current_stats["totalScore"], reverse=True)
+
+
+def get_top_members(clan, members):
+    
+    def awards_score(member):
+        return (member.awards["1st"] * FIRST_PLACE_AWARD_MULTIPLIER + 
+                member.awards["2nd"] * SECOND_PLACE_AWARD_MULTIPLIER + 
+                member.awards["3rd"] * THIRD_PLACE_AWARD_MULTIPLIER)
+    
+    sorted_members = sorted(members, key=awards_score, reverse=True)
+    
+    top_3 = sorted_members[:3]
+    
+    clan["topMembers"] = {
+        f"top{i + 1}": {
+            "name": member.name,
+            "awards": member.awards,
+        }
+        for i, member in enumerate(top_3)
+    }
+    
+    return clan
+    
 
 
 async def fetch_clan_data(COC_EMAIL, COC_PASSWORD, CLAN_TAG):
@@ -80,8 +127,13 @@ async def fetch_clan_data(COC_EMAIL, COC_PASSWORD, CLAN_TAG):
         try:
             clan = await client.get_clan(CLAN_TAG)
             
-            #create_clan_data(clan)
-            return create_member_data(clan.members)
+            clan_data = create_clan_data(clan)
+        
+            member_data = create_member_data(clan.members)
+
+            clan_data = get_top_members(clan_data, member_data)
+
+            return clan_data, member_data
         
         except coc.NotFound:
             print(f"Clan with tag {CLAN_TAG} was not found.")

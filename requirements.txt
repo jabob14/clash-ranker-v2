@@ -2,3 +2,5 @@ coc.py
 questionary
 rich
 python-dotenv
+streamlit
+pandas
